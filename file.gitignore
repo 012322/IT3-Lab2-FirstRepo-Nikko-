@@ -1,0 +1,15 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+*.swp
+*.swo
+
+# OS generated files
+ehthumbs.db
+Desktop.ini
+
+# Optional: if you add node_modules later
+# node_modules/
